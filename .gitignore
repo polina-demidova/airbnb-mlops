@@ -8,3 +8,21 @@ data/
 .DS_Store
 .pytest_cache/
 mlruns/
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+# MLflow artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Local environment
+.venv/
+.DS_Store
